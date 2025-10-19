@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AISTAFFED — Your business. Already staffed with AI.</title>
+<meta name="description" content="AISTAFFED helps companies hire virtual AI staff to automate repetitive work. Hire smarter. Not harder.">
+<style>
+:root{
+  --bg:#0D1117;
+  --card:#121826;
+  --ink:#F4F2EE;
+  --muted:#A6A9B6;
+  --blue:#4285F4;
+  --teal:#00FFC8;
+  --ring: rgba(0,255,200,.3);
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,Noto Sans,'Helvetica Neue',Arial,'Apple Color Emoji','Segoe UI Emoji';line-height:1.6;scroll-behavior:smooth}
+h1,h2,h3{font-family:Poppins,Inter,system-ui,sans-serif;line-height:1.2;margin:0 0 .5rem}
+a{color:var(--ink);text-decoration:none}
+.site-header{position:sticky;top:0;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:16px 20px;background:rgba(13,17,23,.9);backdrop-filter:blur(10px)}
+.brand{display:flex;align-items:center;gap:.6rem;font-weight:700}
+.site-nav{display:flex;gap:1rem;align-items:center}
+.site-nav a{opacity:.85}
+.site-nav .cta{padding:.6rem 1rem;border-radius:10px;background:linear-gradient(90deg,var(--blue),var(--teal));color:#001;font-weight:700}
+.hero{padding:96px 20px;text-align:center;position:relative}
+.hero h1{font-size:clamp(32px,4.5vw,56px);font-weight:800}
+.gradient{background:linear-gradient(90deg,var(--blue),var(--teal));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{opacity:.9;max-width:850px;margin:12px auto 24px}
+.btn{display:inline-block;padding:.8rem 1.1rem;border-radius:12px;border:1px solid rgba(255,255,255,.12);margin:4px}
+.btn.primary{background:linear-gradient(90deg,var(--blue),var(--teal));color:#001;border-color:transparent}
+.btn.ghost{background:transparent;color:var(--ink)}
+.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;max-width:1080px;margin:40px auto;padding:0 20px}
+.features article{background:var(--card);padding:20px;border:1px solid rgba(255,255,255,.06);border-radius:14px}
+.panel{padding:64px 20px;text-align:center;background:linear-gradient(180deg,rgba(0,255,200,.05),rgba(66,133,244,.05))}
+.logos{text-align:center;padding:24px;color:var(--muted)}
+.container{max-width:1080px;margin:0 auto;padding:48px 20px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.card{background:var(--card);padding:20px;border-radius:14px;border:1px solid rgba(255,255,255,.06)}
+.pricing{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+.price{background:var(--card);padding:24px;border-radius:16px;border:1px solid rgba(255,255,255,.06);position:relative}
+.price .badge{position:absolute;top:-12px;right:16px;background:linear-gradient(90deg,var(--blue),var(--teal));color:#001;padding:6px 10px;border-radius:999px;font-size:12px;font-weight:700}
+.price .price-tag{font-size:32px;font-weight:800}
+.grid.icons{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:12px}
+.icon{background:var(--card);border:1px solid rgba(255,255,255,.06);border-radius:12px;padding:16px;text-align:center;color:var(--muted)}
+.form{display:grid;gap:12px;background:var(--card);border:1px solid rgba(255,255,255,.06);border-radius:16px;padding:20px}
+label{display:grid;gap:6px;font-weight:600}
+input,textarea{background:#0b1020;color:var(--ink);border:1px solid rgba(255,255,255,.08);border-radius:10px;padding:12px;outline:none}
+input:focus,textarea:focus{box-shadow:0 0 0 6px var(--ring);border-color:var(--teal)}
+.site-footer{text-align:center;padding:36px 20px;border-top:1px solid rgba(255,255,255,.06);margin-top:24px;color:var(--muted)}
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <a class="brand" href="#top"><strong>AISTAFFED</strong></a>
+  <nav class="site-nav">
+    <a href="#how">How it works</a>
+    <a href="#services">Services</a>
+    <a href="#pricing">Pricing</a>
+    <a href="#integrations">Integrations</a>
+    <a class="cta" href="#contact">Get your AI staff</a>
+  </nav>
+</header>
+
+<section class="hero" id="top">
+  <h1>Your business. <span class="gradient">Already staffed with AI.</span></h1>
+  <p class="lead">Virtual staff that writes, replies, analyzes and automates — 24/7.</p>
+  <a class="btn primary" href="#contact">Get your AI employee</a>
+  <a class="btn ghost" href="#how">See how it works</a>
+</section>
+
+<section class="features">
+  <article><h3>AI Assistant</h3><p>Answers emails & chats, schedules meetings, keeps your inbox clean.</p></article>
+  <article><h3>AI Marketer</h3><p>Creates posts, newsletters and ad copy in your tone-of-voice.</p></article>
+  <article><h3>AI Analyst</h3><p>Turns raw data into insights and weekly reports, automatically.</p></article>
+</section>
+
+<section class="panel" id="how">
+  <h2>How it works</h2>
+  <ol>
+    <li><b>1 — Discover</b>: We map your processes and identify high-ROI tasks.</li>
+    <li><b>2 — Train</b>: Your AI is trained on brand, data and tone.</li>
+    <li><b>3 — Deploy</b>: We integrate with your stack and go live.</li>
+    <li><b>4 — Monitor</b>: Continuous tuning and analytics.</li>
+  </ol>
+</section>
+
+<section class="container" id="services">
+  <h2>Services</h2>
+  <div class="cards">
+    <div class="card"><h3>AI Assistant</h3><ul><li>Inbox replies</li><li>Scheduling</li><li>Knowledge-base answers</li></ul></div>
+    <div class="card"><h3>AI Marketer</h3><ul><li>Social posts</li><li>Ad copy</li><li>Emails</li></ul></div>
+    <div class="card"><h3>AI Analyst</h3><ul><li>Dashboards</li><li>Reports</li><li>Insights</li></ul></div>
+    <div class="card"><h3>Managed AI Ops</h3><ul><li>Data connectors</li><li>Policies</li><li>Monitoring</li></ul></div>
+  </div>
+</section>
+
+<section class="container" id="pricing">
+  <h2>Pricing</h2>
+  <div class="pricing">
+    <div class="price"><h3>Starter</h3><p class="price-tag">€450/mo</p><ul><li>1 AI role</li><li>Standard integrations</li><li>Email support</li></ul></div>
+    <div class="price"><div class="badge">Popular</div><h3>Growth</h3><p class="price-tag">€950/mo</p><ul><li>3 AI roles</li><li>Advanced integrations</li><li>Priority support</li></ul></div>
+    <div class="price"><h3>Enterprise</h3><p class="price-tag">Custom</p><ul><li>Unlimited roles</li><li>Custom connectors</li><li>Dedicated AI Ops</li></ul></div>
+  </div>
+</section>
+
+<section class="container" id="integrations">
+  <h2>Integrations</h2>
+  <p>Works with your favorite tools.</p>
+  <div class="grid icons">
+    <div class="icon">Slack</div>
+    <div class="icon">HubSpot</div>
+    <div class="icon">Google</div>
+    <div class="icon">Notion</div>
+    <div class="icon">Zapier</div>
+    <div class="icon">Typefully</div>
+  </div>
+</section>
+
+<section class="container" id="contact">
+  <h2>Contact</h2>
+  <p class="lead">Tell us about your team and we’ll prepare a tailored AI staff demo.</p>
+  <form class="form" method="post" action="https://formspree.io/f/your-id-here">
+    <label>Full name<input required name="name" placeholder="Jane Doe"></label>
+    <label>Email<input required type="email" name="email" placeholder="jane@company.com"></label>
+    <label>Company<input name="company" placeholder="Company BV"></label>
+    <label>What do you want your AI staff to do?<textarea name="goals" rows="5"></textarea></label>
+    <button class="btn primary" type="submit">Request demo</button>
+  </form>
+</section>
+
+<footer class="site-footer">
+  <p>© 2025 AISTAFFED · Hire smarter. Not harder.</p>
+</footer>
+
+</body>
+</html>
